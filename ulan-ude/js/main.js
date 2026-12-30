@@ -169,7 +169,7 @@
       var q = res && res.demo ? '?demo=1' : '';
       window.location.href = 'spasibo.html' + q;
     }).catch(function (err) {
-      setStatus('error', 'Не удалось отправить заявку: ' + err.message + '. Попробуйте ещё раз или напишите на почту.');
+      setStatus('error', 'Не удалось отправить заявку: ' + err.message + '. Попробуйте ещё раз чуть позже.');
     }).then(function () {
       if (btn) btn.disabled = false;
     });
