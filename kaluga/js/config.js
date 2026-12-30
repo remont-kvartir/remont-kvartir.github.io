@@ -7,8 +7,7 @@ window.SITE_CONFIG = {
   metrikaId: 116422836,
   forms: {
     provider: 'web3forms',
-    accessKey: 'bfdf3dcf-58cd-4cc4-ac06-97e7795321ee',
-    email: 'artyom.zhuravlyov.spbk@mail.ru'
+    accessKey: 'bfdf3dcf-58cd-4cc4-ac06-97e7795321ee'
   },
   wheel: {
     enabled: true,
