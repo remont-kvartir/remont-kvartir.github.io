@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Спасибо! Заявка принята — ТёплыйДом, ремонт квартир в Калуге</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="ТёплыйДом — на главную">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <span class="logo-text">ТЁПЛЫЙДОМ<small>ремонт под ключ · Калуга</small></span>
+    </a>
+  </div>
+</header>
+
+<main class="container">
+  <section class="thanks">
+    <div class="thanks-card">
+      <p class="eyebrow">Заявка отправлена</p>
+      <h1>Спасибо! Мы получили вашу заявку</h1>
+      <p>Менеджер позвонит в течение 15 минут в рабочее время (Пн–Вс, 09:00–20:00), ответит на вопросы и согласует удобное время бесплатного замера.</p>
+      <p>Если вы крутили колесо и выиграли скидку, она уже прикреплена к заявке: менеджер подтвердит её при звонке.</p>
+      <p class="thanks-demo" id="demoNote" hidden>Сайт пока работает в демо-режиме: заявка проверена, но письмо на почту не отправлено. Подключите форму — и письма начнут приходить.</p>
+      <div class="thanks-actions">
+        <a class="btn btn-accent btn-lg" href="index.html">Вернуться на сайт</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div><strong>ТёплыйДом</strong> — ремонт квартир под ключ, Калуга. Цены на сайте не являются публичной офертой.</div>
+    <div class="dev-credit"><a class="dev-link" href="https://artyomzhuravlyov.github.io/site-pod-klyuch/" rel="nofollow noopener" target="_blank">Сделал сайт: Артём →</a></div>
+  </div>
+</footer>
+
+<script>
+  if (location.search.indexOf('demo=1') !== -1) {
+    document.getElementById('demoNote').hidden = false;
+  }
+</script>
+</body>
+</html>
