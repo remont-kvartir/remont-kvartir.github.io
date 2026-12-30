@@ -245,3 +245,6 @@ select:focus, input:focus, textarea:focus { border-color: var(--ink); box-shadow
   .header-cta { padding: .6em 1em; font-size: .85rem; }
   .form-card, .quiz { padding: 22px; }
 }
+
+/* Wheel: атрибут hidden должен скрывать кнопки (иначе .wheel-btn/inline-flex оставляет их видимыми) */
+.wheel-btn[hidden], .wheel-cta[hidden], .wheel-timer[hidden], .wheel-result[hidden] { display: none !important; }

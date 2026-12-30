@@ -222,3 +222,6 @@ select:focus, input:focus, textarea:focus { border-color: var(--accent); box-sha
   .form-card { padding: 22px; }
   .price-row { grid-template-columns: 1fr; gap: 4px; }
 }
+
+/* Wheel: атрибут hidden должен скрывать кнопки (иначе .wheel-btn/inline-flex оставляет их видимыми) */
+.wheel-btn[hidden], .wheel-cta[hidden], .wheel-timer[hidden], .wheel-result[hidden] { display: none !important; }

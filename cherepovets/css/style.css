@@ -404,3 +404,6 @@ select:focus, input:focus, textarea:focus { border-color: var(--accent); }
 .thanks-card p { color: var(--muted); }
 .thanks-actions { margin-top: 22px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 .thanks-demo { margin-top: 14px; font-size: .82rem; }
+
+/* Wheel: атрибут hidden должен скрывать кнопки (иначе .wheel-btn/inline-flex оставляет их видимыми) */
+.wheel-btn[hidden], .wheel-cta[hidden], .wheel-timer[hidden], .wheel-result[hidden] { display: none !important; }

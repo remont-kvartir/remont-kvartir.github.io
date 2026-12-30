@@ -127,6 +127,7 @@
     var name = (form.querySelector('input[name="name"]') || {}).value || '';
     var phone = (form.querySelector('input[name="phone"]') || {}).value || '';
     var comment = (form.querySelector('textarea[name="comment"]') || {}).value || '';
+    var channel = (form.querySelector('select[name="channel"]') || {}).value || 'Позвонить';
     var coupon = (form.querySelector('input[name="coupon"]') || {}).value || '';
     var digits = phone.replace(/\D/g, '');
 
@@ -149,6 +150,7 @@
       name: name.trim(),
       phone: phone,
       comment: comment.trim(),
+      channel: channel,
       coupon: coupon,
       city: cfg.city || '',
       brand: cfg.brand || '',
