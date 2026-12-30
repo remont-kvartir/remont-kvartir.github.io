@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://remont-kvartir.github.io/sitemap.xml
