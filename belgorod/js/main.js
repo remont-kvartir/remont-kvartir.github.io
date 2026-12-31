@@ -114,7 +114,9 @@
       return;
     }
     var y = window.pageYOffset || document.documentElement.scrollTop || window.scrollY || 0;
-    var p = Math.max(0, Math.min(1, (y - 110) / 330));
+    var heroSec = document.querySelector('.hero');
+    var hh = (heroSec && heroSec.offsetHeight) || 700;
+    var p = Math.max(0, Math.min(1, (y - hh * 0.45) / (hh * 0.55)));
     var e = p * p * (3 - 2 * p);
     fc2.style.transform = 'translate3d(' + (e * 280).toFixed(1) + 'px,' + (e * -42).toFixed(1) + 'px,0) rotate(' + (e * 14).toFixed(2) + 'deg) scale(' + (1 - e * 0.14).toFixed(3) + ')';
     fc2.style.opacity = (1 - e * 0.99).toFixed(3);
